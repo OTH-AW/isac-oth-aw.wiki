@@ -53,7 +53,7 @@ dann: /updatedAt
 
 #### Ansicht Datensatz in MongoDB
 
-[Beispieldatensatz](../Beispieldatensatz)
+[Beispieldatensatz](Beispieldatensatz)
 
 ## TP1 Fertigstellung Druck
 
