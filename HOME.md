@@ -48,7 +48,7 @@ Für jede Station kann eine einzelne Ansicht gewählt werden und es können die 
 ### 6.2 [RC522 Bericht](RC522-Bericht)
 ### 6.3 [NFC RFID mit PN532 Modul](NFC-RFID-mit-PN532-Modul)
 ### 6.4 [PN532 Modul mit UART und Libnfc](PN532-Modul-mit-UART-und-Libnfc)
-### 6.5 [Nutzung des PN532 NFC HAT](../Nutzung-des-PN532-NFC-HAT)
+### 6.5 [Nutzung des PN532 NFC HAT](Nutzung-des-PN532-NFC-HAT)
 ### 6.6 [ndeflib](ndeflib)
 ### 6.7 [Pi – Standard Installation](Pi-–-Standard-Installation)
 ### 6.8 [Webcam Authentifizierung](Webcam-Authentifizierung)
