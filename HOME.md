@@ -32,7 +32,7 @@ Für jede Station kann eine einzelne Ansicht gewählt werden und es können die 
 ### 3.1 [Allgemein](../Allgemein-Balena)
 
 ## 4. React
-### 4.1 [Einbindungen](/React/Einbindungen)
+### 4.1 [Einbindungen](Einbindungen)
 ### 4.2 [Foerderband](../Foerderband)
 ### 4.3 [How To](../How-To)
 ### 4.4 [Konventionen](../Konventionen)
